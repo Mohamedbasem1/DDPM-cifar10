@@ -1,0 +1,56 @@
+# Exercise PDF
+exercise-02.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Data
+data/
+*.cifar
+cifar-10-*
+
+# Model checkpoints
+*.pt
+*.pth
+models/
+
+# Outputs
+plots/
+generated_images/
+runs/
+
+# OS
+.DS_Store
+Thumbs.db
